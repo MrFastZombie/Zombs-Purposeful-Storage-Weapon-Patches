@@ -1,0 +1,40 @@
+[
+    {
+		"file": "purposefulstorage:config/restrictions/weapons/arrows",
+		"op": "addmerge", 
+		"path": "/CollectibleCodes",
+		"side": "server",
+		"value": [
+			"weaponpacka:arrow-*"
+		],
+		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/weaponpacka:arrow-regular-antler*",
+		"value": { "translation": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 }, "scaleXYZ": { "x": 0.9, "y": 1, "z": 1 } },
+		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/weaponpacka:arrow-antler-*",
+		"value": { "translation": { "x": -0.03, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 }, "scaleXYZ": { "x": 0.9, "y": 1, "z": 1 } },
+		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/weaponpacka:arrow-segmented-*",
+		"value": { "translation": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 }, "scaleXYZ": { "x": 0.9, "y": 1, "z": 1 } },
+		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/weaponpacka:arrow-*",
+		"value": { "translation": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 }, "scaleXYZ": { "x": 0.9, "y": 1, "z": 1 } },
+		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
+	}
+]

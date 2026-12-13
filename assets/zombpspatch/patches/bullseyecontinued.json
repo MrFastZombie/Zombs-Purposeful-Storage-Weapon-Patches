@@ -1,0 +1,93 @@
+[
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/game:arrow-crude",
+		"value": { "translation": { "x": 0.37, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+		"dependsOn": [ { "modid": "bullseyecontinued" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/game:arrow-flint",
+		"value": { "translation": { "x": 0.37, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+		"dependsOn": [ { "modid": "bullseyecontinued" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/game:arrow-copper",
+		"value": { "translation": { "x": 0.37, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+		"dependsOn": [ { "modid": "bullseyecontinued" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/game:arrow-tinbronze",
+		"value": { "translation": { "x": 0.37, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+		"dependsOn": [ { "modid": "bullseyecontinued" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/game:arrow-bismuthbronze",
+		"value": { "translation": { "x": 0.37, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+		"dependsOn": [ { "modid": "bullseyecontinued" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/game:arrow-blackbronze",
+		"value": { "translation": { "x": 0.37, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+		"dependsOn": [ { "modid": "bullseyecontinued" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/game:arrow-gold",
+		"value": { "translation": { "x": 0.37, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+		"dependsOn": [ { "modid": "bullseyecontinued" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/game:arrow-silver",
+		"value": { "translation": { "x": 0.37, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+		"dependsOn": [ { "modid": "bullseyecontinued" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/game:arrow-iron",
+		"value": { "translation": { "x": 0.37, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+		"dependsOn": [ { "modid": "bullseyecontinued" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/game:arrow-meteoriciron",
+		"value": { "translation": { "x": 0.37, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+		"dependsOn": [ { "modid": "bullseyecontinued" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/game:arrow-steel",
+		"value": { "translation": { "x": 0.37, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+		"dependsOn": [ { "modid": "bullseyecontinued" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/game:arrow-bone",
+		"value": { "translation": { "x": 0.37, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+		"dependsOn": [ { "modid": "bullseyecontinued" } ]
+	},
+    {
+		"file": "purposefulstorage:config/transformations/weapons/arrowrack",
+		"op": "addmerge", 
+		"path": "/game:arrow-obsidian",
+		"value": { "translation": { "x": 0.37, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
+		"dependsOn": [ { "modid": "bullseyecontinued" } ]
+	}
+]

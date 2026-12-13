@@ -5,7 +5,7 @@
 		"path": "/CollectibleCodes",
 		"side": "server",
 		"value": ["extrafirearms:firearm-jezail-*"],
-		"dependsOn": [ { "modid": "mannyjezail" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
     {
 		"file": "purposefulstorage:config/restrictions/weapons/longweapons",
@@ -13,7 +13,7 @@
 		"path": "/CollectibleCodes",
 		"side": "server",
 		"value": ["extrafirearms:firearm-hallrifle-*"],
-		"dependsOn": [ { "modid": "mannyhallrifle" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
     {
 		"file": "purposefulstorage:config/restrictions/weapons/longweapons",
@@ -21,7 +21,7 @@
 		"path": "/CollectibleCodes",
 		"side": "server",
 		"value": ["extrafirearms:firearm-arquebusflintlock-*"],
-		"dependsOn": [ { "modid": "mannyflintlockarquebus" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
 	{
 		"file": "purposefulstorage:config/restrictions/weapons/longweapons",
@@ -29,7 +29,7 @@
 		"path": "/CollectibleCodes",
 		"side": "server",
 		"value": ["extrafirearms:firearm-musket-*"],
-		"dependsOn": [ { "modid": "mannymaltiezpartialpack" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
 	{
 		"file": "purposefulstorage:config/restrictions/weapons/longweapons",
@@ -45,7 +45,7 @@
 		"path": "/CollectibleCodes",
 		"side": "server",
 		"value": ["extrafirearms:firearm-carbine-*"],
-		"dependsOn": [ { "modid": "mannymaltiezpartialpack" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
 	{
 		"file": "purposefulstorage:config/restrictions/weapons/longweapons",
@@ -61,7 +61,7 @@
 		"path": "/CollectibleCodes",
 		"side": "server",
 		"value": ["extrafirearms:firearm-arquebus-*"],
-		"dependsOn": [ { "modid": "mannymaltiezpartialpack" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
 	{
 		"file": "purposefulstorage:config/restrictions/weapons/longweapons",
@@ -77,7 +77,7 @@
 		"path": "/CollectibleCodes",
 		"side": "server",
 		"value": ["extrafirearms:firearm-tanegashimamusket-*"],
-		"dependsOn": [ { "modid": "mannytanegashimamusket" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
 	{
 		"file": "purposefulstorage:config/restrictions/weapons/longweapons",
@@ -85,7 +85,7 @@
 		"path": "/CollectibleCodes",
 		"side": "server",
 		"value": ["extrafirearms:firearm-squirrelmusket*"],
-		"dependsOn": [ { "modid": "mannysquirrelmusket" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
 	{
 		"file": "purposefulstorage:config/transformations/weapons/weaponrack",
@@ -93,7 +93,7 @@
 		"path": "/extrafirearms:firearm-musket-*",
 		"side": "server",
 		"value": { "origin": { "x": 0, "y": 0, "z": 0 }, "translation": { "x": 0.57, "y": 0, "z": 0.5 }, "rotation": { "x": 0, "y": -90, "z": -5 }, "scale": 0.825 },
-		"dependsOn": [ { "modid": "mannymaltiezpartialpack" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
 	{
 		"file": "purposefulstorage:config/transformations/weapons/weaponrack",
@@ -101,7 +101,7 @@
 		"path": "/extrafirearms:firearm-carbine-*",
 		"side": "server",
 		"value": { "origin": { "x": 0, "y": 0, "z": 0 }, "translation": { "x": 0.92, "y": -0.04, "z": 0.51 }, "rotation": { "x": 0, "y": -90, "z": -5 }, "scale": 0.825 },
-		"dependsOn": [ { "modid": "mannymaltiezpartialpack" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
 	{
 		"file": "purposefulstorage:config/transformations/weapons/weaponrack",
@@ -125,7 +125,7 @@
 		"path": "/extrafirearms:firearm-arquebus-*",
 		"side": "server",
 		"value": { "origin": { "x": 0, "y": 0, "z": 0 }, "translation": { "x": 1, "y": -0.028, "z": 0.51 }, "rotation": { "x": 0, "y": -90, "z": -5 } },
-		"dependsOn": [ { "modid": "mannymaltiezpartialpack" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
     {
 		"file": "purposefulstorage:config/transformations/weapons/weaponrack",
@@ -133,7 +133,7 @@
 		"path": "/extrafirearms:firearm-jezail-*",
 		"side": "server",
 		"value": { "origin": { "x": 0, "y": 0, "z": 0 }, "translation": { "x": 0.57, "y": -0.01, "z": 0.5 }, "rotation": { "x": 0, "y": -90, "z": -5 }, "scale": 0.825 },
-		"dependsOn": [ { "modid": "mannyjezail" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
     {
 		"file": "purposefulstorage:config/transformations/weapons/weaponrack",
@@ -141,7 +141,7 @@
 		"path": "/extrafirearms:firearm-hallrifle-*",
 		"side": "server",
 		"value": { "origin": { "x": 0, "y": 0, "z": 0 }, "translation": { "x": 0.9, "y": -0.015, "z": 0.52 }, "rotation": { "x": 0, "y": -90, "z": -5 }, "scale": 0.825 },
-		"dependsOn": [ { "modid": "mannyhallrifle" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
     {
 		"file": "purposefulstorage:config/transformations/weapons/weaponrack",
@@ -149,7 +149,7 @@
 		"path": "/extrafirearms:firearm-arquebusflintlock-*",
 		"side": "server",
 		"value": { "origin": { "x": 0, "y": 0, "z": 0 }, "translation": { "x": 1.06, "y": -0.028, "z": 0.51 }, "rotation": { "x": 0, "y": -90, "z": -5 }, "scale": 0.9 },
-		"dependsOn": [ { "modid": "mannyflintlockarquebus" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
 	{
 		"file": "purposefulstorage:config/transformations/weapons/weaponrack",
@@ -165,7 +165,7 @@
 		"path": "/extrafirearms:firearm-tanegashimamusket-*",
 		"side": "server",
 		"value": { "origin": { "x": 0, "y": 0, "z": 0 }, "translation": { "x": 0.57, "y": -0.03, "z": 0.52 }, "rotation": { "x": 0, "y": -90, "z": -5 }, "scale": 0.81 },
-		"dependsOn": [ { "modid": "mannytanegashimamusket" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	},
 	{
 		"file": "purposefulstorage:config/transformations/weapons/weaponrack",
@@ -173,6 +173,6 @@
 		"path": "/extrafirearms:firearm-squirrelmusket*",
 		"side": "server",
 		"value": { "origin": { "x": 0, "y": 0, "z": 0 }, "translation": { "x": 0.59, "y": -0.01, "z": 0.52 }, "rotation": { "x": 0, "y": -90, "z": -5 }, "scale": 0.81 },
-		"dependsOn": [ { "modid": "mannysquirrelmusket" } ]
+		"dependsOn": [ { "modid": "mannyextrafirearms" } ]
 	}
 ]

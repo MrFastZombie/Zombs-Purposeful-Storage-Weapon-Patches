@@ -20,7 +20,8 @@
 			"weaponpacka:claymore-*",
 			"weaponpacka:zweihander-*",
 			"weaponpacka:flamberge-*",
-			"weaponpacka:kukri-*"
+			"weaponpacka:kukri-*",
+			"weaponpacka:flintsword-*"
 
         ],
 		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
@@ -159,6 +160,14 @@
 		"path": "/weaponpacka:flamberge-*",
 		"side": "server",
 		"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "translation": { "x": -1, "y": 0, "z": 0.041 }, "rotation": { "x": -90, "y": 0, "z": 0 }, "scale": 0.65 },
+		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
+	},
+	{
+		"file": "purposefulstorage:config/transformations/weapons/swordpedestal",
+		"op": "addmerge", 
+		"path": "/weaponpacka:flintsword-*",
+		"side": "server",
+		"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "translation": { "x": 0, "y": -0.05, "z": 0.02 }, "rotation": { "x": -90, "y": -180, "z": 0 }, "scale": 1.25 },
 		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
 	},
     {

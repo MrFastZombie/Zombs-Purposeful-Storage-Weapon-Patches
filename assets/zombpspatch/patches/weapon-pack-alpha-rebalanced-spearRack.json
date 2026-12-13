@@ -10,7 +10,10 @@
 			"weaponpacka:polespear-*", 
 			"weaponpacka:haleberd-*",
 			"weaponpacka:heavyspear-*",
-			"weaponpacka:warscythe-*"
+			"weaponpacka:warscythe-*",
+			"weaponpacka:primitivespear-*",
+			"weaponpacka:antlerspear-*",
+			"weaponpacka:tepoztopilli-*"
 		],
 		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
 	},
@@ -71,6 +74,30 @@
 		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
 	},
 	{
+		"file": "purposefulstorage:config/transformations/weapons/spearrack",
+		"op": "addmerge", 
+		"path": "/weaponpacka:tepoztopilli-*",
+		"side": "server",
+		"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5}, "translation": { "x": 0.56, "y": -0.3, "z": -0.02 }, "rotation": { "x": -52, "y": 0, "z": 0 }, "scale": 0.95 },
+		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
+	},
+	{
+		"file": "purposefulstorage:config/transformations/weapons/spearrack",
+		"op": "addmerge", 
+		"path": "/weaponpacka:primitivespear-*",
+		"side": "server",
+		"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5}, "translation": { "x": 1.1, "y": -0.06, "z": 0.15 }, "rotation": { "x": 0, "y": 0, "z": 0 }, "scale": 1 },
+		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
+	},
+	{
+		"file": "purposefulstorage:config/transformations/weapons/spearrack",
+		"op": "addmerge", 
+		"path": "/weaponpacka:antlerspear-*",
+		"side": "server",
+		"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5}, "translation": { "x": 0.39, "y": -0.28, "z": -0.01 }, "rotation": { "x": -59, "y": 0, "z": 0 }, "scale": 0.85 },
+		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
+	},
+	{
 		"file": "weaponpacka:itemtypes/tool/naginata.json",
 		"op": "addmerge", 
 		"path": "/attributes/psGroup",
@@ -112,6 +139,22 @@
 	},
 	{
 		"file": "weaponpacka:itemtypes/tool/warscythe.json",
+		"op": "addmerge", 
+		"path": "/attributes/psGroup",
+		"side": "server",
+		"value": "spear",
+		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
+	},
+	{
+		"file": "weaponpacka:itemtypes/tool/antlerspear.json",
+		"op": "addmerge", 
+		"path": "/attributes/psGroup",
+		"side": "server",
+		"value": "spear",
+		"dependsOn": [ { "modid": "weaponpackalphareb" } ]
+	},
+	{
+		"file": "weaponpacka:itemtypes/tool/primitivespear.json",
 		"op": "addmerge", 
 		"path": "/attributes/psGroup",
 		"side": "server",
