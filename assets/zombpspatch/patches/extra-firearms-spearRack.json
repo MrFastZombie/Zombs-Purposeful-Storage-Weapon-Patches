@@ -1,6 +1,6 @@
 [
 	{
-		"file": "mannyextrafirearms:itemtypes/firearms/wheellockcarbineslug",
+		"file": "extrafirearms:itemtypes/firearms/wheellockcarbineslug",
 		"op": "addmerge", 
 		"path": "/attributes/psGroup",
 		"side": "server",
