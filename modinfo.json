@@ -4,7 +4,7 @@
   "name": "Zomb's Purposeful Storage weapons patches",
   "authors": ["MrFastZombie"],
   "description": "Patch mod that makes some weapon mods work with Purposeful Storage.",
-  "version": "2.8.0",
+  "version": "2.8.1",
   "dependencies": {
     "game" : "1.22.0",
     "purposefulstorage": "2.3.0"
